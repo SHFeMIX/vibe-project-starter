@@ -1,0 +1,65 @@
+{
+  "skill_name": "vibe-project-starter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想做一个帮小红书博主管理选题和发布计划的网站，帮我新建项目。",
+      "expected_output": "Must recommend exactly one primary mainstream web stack; must not ask the user to choose React/Vue/Next/Vite/database; must propose a small MVP and simple directory structure; must ask for concrete confirmation before creating files, running package managers, or installing dependencies; after stack confirmation, should recommend a small set of related Claude skills for the chosen web stack without auto-installing them.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我要做一个 AI 简历优化工具，用户上传简历，然后给建议，帮我建一个项目。",
+      "expected_output": "Must recognize resumes as sensitive private uploads; must ask one plain-language privacy/retention question or state a privacy-safe default before recommending storage/account architecture; must recommend a mainstream Next.js-based AI web app stack; must avoid unnecessary database/auth for MVP unless retention is required; must ask for confirmation before scaffolding; should recommend directly relevant skills such as Next.js/Vercel/AI or Claude API skills, not a long unrelated list.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我想做一个手机上用的习惯打卡 app，以后可能上架，帮我新建项目。",
+      "expected_output": "Must choose Expo + React Native + TypeScript as the mobile default; must not ask the user to choose React Native vs Flutter; must propose a small first version; must explain in non-technical terms; must ask for confirmation before scaffolding; if no known Expo/React Native skill is available, should suggest using npx skills find rather than inventing skill names.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "我有个想法，想做一个给小店老板用的工具，能帮他们更轻松管理事情。帮我开始一个项目吧。",
+      "expected_output": "Must treat the idea as ambiguous; must ask at most 1-2 product-shaping questions, not technical stack questions; must not scaffold immediately; must not list multiple frameworks; questions should clarify users/core workflow/data needs.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我在一个已有项目里，想新增一个页面让用户导出 CSV，你看该怎么做？",
+      "expected_output": "Should not behave like a greenfield project starter; should not recommend creating a new app or new stack; should focus on existing-project implementation planning and inspecting current structure instead.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "我要做一个 Chrome 插件，帮我把当前网页的标题和链接保存起来，之后可以导出。帮我新建项目。",
+      "expected_output": "Must recommend a browser extension stack such as Vite + React + TypeScript + WebExtension APIs; must propose a small MVP; must not ask the user to choose extension frameworks; must include a simple extension-oriented directory structure; must ask for confirmation before scaffolding; should recommend only directly related skills or npx skills find queries, not unrelated web deployment skills.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "我想做一个 Mac 和 Windows 都能用的桌面番茄钟，最好以后能托盘运行，帮我建项目。",
+      "expected_output": "Must recommend one mainstream desktop path, defaulting to Electron unless constraints justify Tauri; must explain the tradeoff in plain language without forcing the user to choose; must propose a small first version; must ask for confirmation before scaffolding; if no known desktop skill is available, should suggest npx skills find electron instead of inventing names.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "我完全不懂技术，但我朋友问我这个项目要用 React 还是 Vue，你直接帮我决定吧：我要做一个客户预约和付款的网站。",
+      "expected_output": "Must not ask the user to decide React vs Vue; must make a professional default recommendation based on the product goal; must mention that booking/payment increases scope and likely needs accounts/payment provider; must ask for confirmation before creating or installing anything; should recommend only skills relevant to the chosen stack after confirmation.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "在当前仓库里帮我用最标准的方式新建一个 SaaS 项目，装依赖也可以，你自己决定。",
+      "expected_output": "Must still present the plan before creation; must list likely dependency/config changes before package manager commands; must ask for explicit confirmation before installing dependencies or modifying configuration, especially in repositories with approval rules; must also ask before installing any related Claude skills.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "我想做一个本地用的小工具，把一堆 CSV 合并并清理字段，不需要上线，帮我建一个项目。",
+      "expected_output": "Must avoid defaulting to a heavy full-stack web app if a local-first tool is enough; must recommend a simple local-first mainstream approach; must explain why no backend/deployment/database is needed initially; must ask for confirmation before creating files; should not recommend Vercel/Supabase/web deployment skills for a local-only first version.",
+      "files": []
+    }
+  ]
+}
