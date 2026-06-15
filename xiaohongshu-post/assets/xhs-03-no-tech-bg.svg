@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F3EA"/>
+      <stop offset="1" stop-color="#EEF7F0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#202124" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;}
+      .title{font-size:94px;font-weight:850;letter-spacing:-3px;fill:#202124;}
+      .subtitle{font-size:36px;font-weight:520;fill:#555862;}
+      .big{font-size:48px;font-weight:820;fill:#202124;}
+      .body{font-size:33px;fill:#3F424A;}
+      .small{font-size:26px;fill:#686B76;}
+      .foot{font-size:31px;font-weight:700;fill:#4B4B56;}
+    </style>
+  </defs>
+
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <circle cx="1040" cy="180" r="190" fill="#DCEBDE" opacity="0.5"/>
+  <circle cx="130" cy="1380" r="220" fill="#E6E2FF" opacity="0.42"/>
+
+  <text x="92" y="250" class="sans title">不需要</text>
+  <text x="92" y="362" class="sans title">技术背景</text>
+  <text x="98" y="442" class="sans subtitle">你讲需求，它先帮你把方向捋清楚。</text>
+
+  <g transform="translate(92 575)">
+    <rect width="1016" height="760" rx="46" fill="#FFFFFF" opacity="0.84" filter="url(#shadow)"/>
+
+    <g transform="translate(58 62)">
+      <rect width="900" height="150" rx="34" fill="#F4F1EA" stroke="#E2DED3" stroke-width="2"/>
+      <text x="42" y="62" class="sans small">你只需要说：</text>
+      <text x="42" y="116" class="sans big">“我想做一个小红书选题管理工具”</text>
+    </g>
+
+    <g transform="translate(58 286)">
+      <rect width="262" height="198" rx="34" fill="#ECEBFF"/>
+      <text x="34" y="76" class="sans body">给谁用？</text>
+      <text x="34" y="132" class="sans small">个人 / 团队</text>
+    </g>
+    <g transform="translate(377 286)">
+      <rect width="262" height="198" rx="34" fill="#EEF8F1"/>
+      <text x="34" y="76" class="sans body">做什么？</text>
+      <text x="34" y="132" class="sans small">记录 / 排期</text>
+    </g>
+    <g transform="translate(696 286)">
+      <rect width="262" height="198" rx="34" fill="#FFF7DE"/>
+      <text x="34" y="76" class="sans body">第一版？</text>
+      <text x="34" y="132" class="sans small">先别膨胀</text>
+    </g>
+
+    <g transform="translate(58 574)">
+      <rect width="900" height="108" rx="34" fill="#F7F6FF" stroke="#D8D5FF" stroke-width="2"/>
+      <text x="38" y="68" class="sans foot">不用先懂 React / Vue / 数据库 / 部署</text>
+    </g>
+  </g>
+
+  <text x="92" y="1458" class="sans body">好的开始：先把技术选择题从新手身上拿走一点。</text>
+</svg>

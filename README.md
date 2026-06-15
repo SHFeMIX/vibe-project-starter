@@ -32,8 +32,8 @@ Use this skill when the user says things like:
 - “I want to build an app but don’t know what stack to use.”
 - “I’m not technical — just choose the right setup for me.”
 - “Start a project for an AI tool / SaaS / dashboard / mobile app / browser extension.”
-- “帮我新建项目。”
-- “我有个想法，但不知道该用什么技术栈。”
+- “Build me an app, but choose the stack for me.”
+- “Start a project for this idea.”
 
 It is especially useful for beginners, solo builders, product people, designers, creators, and small business owners who can describe what they want to build but do not want to debate implementation details.
 

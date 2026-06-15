@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>vibe-project-starter 小红书配图预览</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #17171f;
+      color: #f8f3ea;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    p { color: #c9c5d8; margin: 0 0 28px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+    figure { margin: 0; }
+    img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      background: white;
+      box-shadow: 0 24px 60px rgba(0,0,0,.35);
+    }
+    figcaption { margin-top: 10px; color: #c9c5d8; font-size: 14px; }
+    code { color: #fff; background: rgba(255,255,255,.1); padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>vibe-project-starter 小红书配图预览</h1>
+  <p>所有图片为 3:4 SVG 源文件，可直接上传支持 SVG 的工具，或导出为 PNG 后发布。</p>
+  <div class="grid">
+    <figure><img src="assets/xhs-01-cover.svg" alt="封面"><figcaption>01 封面：别让项目长歪</figcaption></figure>
+    <figure><img src="assets/xhs-02-pain.svg" alt="痛点"><figcaption>02 痛点：项目能跑，但越改越乱</figcaption></figure>
+    <figure><img src="assets/xhs-03-no-tech-bg.svg" alt="无需技术背景"><figcaption>03 卖点：不需要技术背景</figcaption></figure>
+    <figure><img src="assets/xhs-04-brainstorm-first.svg" alt="先聊需求"><figcaption>04 卖点：先聊需求，再选技术栈</figcaption></figure>
+    <figure><img src="assets/xhs-05-ai-friendly.svg" alt="AI 友好"><figcaption>05 卖点：AI 友好，而不是硬搬最佳实践</figcaption></figure>
+  </div>
+</body>
+</html>
